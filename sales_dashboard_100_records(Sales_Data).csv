@@ -1,0 +1,101 @@
+Order_ID,Order_Date,Region,Product,Category,Sales,Profit,Quantity,Profit Margin,Sales Category,Month name
+ORD-1042,1/2/2026,West,Backpack,Accessories,"?6,580",?786,7,0.119453,High,Jan
+ORD-1005,1/4/2026,South,Office Chair,Furniture,"?64,456","?17,678",8,0.274264615,High,Jan
+ORD-1096,1/15/2026,West,T-Shirt,Clothing,"?3,632",?670,4,0.184471366,Medium,Jan
+ORD-1047,1/21/2026,North,Running Shoes,Clothing,"?6,432","?1,408",2,0.218905473,High,Jan
+ORD-1061,1/21/2026,East,Laptop,Electronics,"?329,485","?97,447",5,0.295755497,High,Jan
+ORD-1056,1/27/2026,North,Mixer Grinder,Home Appliances,"?31,700","?6,253",5,0.197255521,High,Jan
+ORD-1036,1/28/2026,North,Bookshelf,Furniture,"?41,069","?7,889",7,0.192091358,High,Jan
+ORD-1014,1/29/2026,South,Running Shoes,Clothing,"?14,995","?3,663",5,0.244281427,High,Jan
+ORD-1044,1/30/2026,North,Headphones,Electronics,"?12,920","?1,709",4,0.132275542,High,Jan
+ORD-1031,2/2/2026,East,T-Shirt,Clothing,"?4,776",?666,8,0.139447236,Medium,Feb
+ORD-1015,2/3/2026,South,Backpack,Accessories,"?1,992",?351,1,0.176204819,Medium,Feb
+ORD-1046,2/4/2026,South,Laptop,Electronics,"?108,356","?10,450",2,0.09644136,High,Feb
+ORD-1009,2/5/2026,North,Jacket,Clothing,"?22,310","?4,876",5,0.218556701,High,Feb
+ORD-1033,2/6/2026,South,Office Chair,Furniture,"?8,028","?2,299",2,0.286372696,High,Feb
+ORD-1039,2/8/2026,West,Desk,Furniture,"?72,736","?21,084",8,0.289870216,High,Feb
+ORD-1027,2/10/2026,North,Office Chair,Furniture,"?7,446","?2,165",1,0.29076014,High,Feb
+ORD-1090,2/11/2026,South,Desk,Furniture,"?61,428","?18,080",6,0.294328319,High,Feb
+ORD-1035,2/19/2026,West,Office Chair,Furniture,"?81,352","?10,226",8,0.125700659,High,Feb
+ORD-1054,2/24/2026,South,Wrist Watch,Accessories,"?9,198",?991,3,0.107740813,High,Feb
+ORD-1037,2/25/2026,South,Laptop,Electronics,"?449,652","?122,369",7,0.272141567,High,Feb
+ORD-1018,3/12/2026,West,Wrist Watch,Accessories,"?27,055","?3,588",7,0.13261874,High,Mar
+ORD-1083,3/17/2026,North,Air Cooler,Home Appliances,"?102,193","?17,977",7,0.175912244,High,Mar
+ORD-1059,3/18/2026,North,Jacket,Clothing,"?2,416",?237,1,0.098096026,Medium,Mar
+ORD-1024,3/20/2026,East,Backpack,Accessories,"?13,895","?3,142",5,0.226124505,High,Mar
+ORD-1022,3/22/2026,West,Water Bottle,Accessories,"?1,764",?265,6,0.150226757,Medium,Mar
+ORD-1019,3/23/2026,West,Smartphone,Electronics,"?19,185","?2,239",1,0.11670576,High,Mar
+ORD-1013,3/25/2026,West,Coffee Maker,Home Appliances,"?18,525","?4,724",3,0.255006748,High,Mar
+ORD-1079,3/28/2026,North,T-Shirt,Clothing,"?10,040",-?509,8,-0.050697211,High,Mar
+ORD-1077,3/31/2026,East,Office Chair,Furniture,"?67,977","?16,488",7,0.242552628,High,Mar
+ORD-1063,4/1/2026,West,Coffee Maker,Home Appliances,"?11,217","?3,225",3,0.287510029,High,Apr
+ORD-1084,4/1/2026,West,Wrist Watch,Accessories,"?14,552","?2,649",2,0.182036833,High,Apr
+ORD-1099,4/4/2026,North,Smartphone,Electronics,"?146,251","?42,127",7,0.288045894,High,Apr
+ORD-1072,4/8/2026,East,Coffee Maker,Home Appliances,"?9,910","?2,932",2,0.295862765,High,Apr
+ORD-1067,4/9/2026,West,Desk,Furniture,"?34,608","?2,965",4,0.085673833,High,Apr
+ORD-1091,4/20/2026,North,Headphones,Electronics,"?15,748","?3,883",4,0.246570993,High,Apr
+ORD-1006,4/21/2026,East,Air Cooler,Home Appliances,"?84,518","?12,398",7,0.146690646,High,Apr
+ORD-1003,4/22/2026,South,Coffee Maker,Home Appliances,"?14,420","?1,257",7,0.087170596,High,Apr
+ORD-1010,4/30/2026,North,Mixer Grinder,Home Appliances,"?18,280","?5,785",4,0.316466083,High,Apr
+ORD-1080,5/1/2026,East,Desk,Furniture,"?39,180","?10,830",6,0.276416539,High,May
+ORD-1001,5/6/2026,South,Mixer Grinder,Home Appliances,"?4,808","?1,240",2,0.257903494,Medium,May
+ORD-1081,5/6/2026,West,Office Chair,Furniture,"?23,656","?2,031",4,0.085855597,High,May
+ORD-1017,5/15/2026,West,Headphones,Electronics,"?9,715",-?522,5,-0.053731343,High,May
+ORD-1070,5/16/2026,North,Laptop,Electronics,"?118,236","?14,526",2,0.122855983,High,May
+ORD-1068,5/23/2026,East,Bookshelf,Furniture,"?15,340","?4,787",5,0.312059974,High,May
+ORD-1089,5/27/2026,South,Mixer Grinder,Home Appliances,"?17,796","?3,302",4,0.185547314,High,May
+ORD-1076,6/1/2026,South,Mixer Grinder,Home Appliances,"?34,104","?6,022",7,0.176577528,High,Jun
+ORD-1049,6/3/2026,West,Desk,Furniture,"?50,008","?12,062",7,0.241201408,High,Jun
+ORD-1053,6/3/2026,North,Coffee Maker,Home Appliances,"?7,271","?2,008",1,0.276165589,High,Jun
+ORD-1048,6/10/2026,South,Running Shoes,Clothing,"?20,016","?2,583",6,0.129046763,High,Jun
+ORD-1071,6/10/2026,West,Smartphone,Electronics,"?242,578","?61,821",7,0.254849986,High,Jun
+ORD-1100,6/17/2026,East,Desk,Furniture,"?72,541","?9,488",7,0.130794999,High,Jun
+ORD-1074,6/19/2026,East,Bookshelf,Furniture,"?21,511","?6,620",7,0.307749523,High,Jun
+ORD-1057,6/20/2026,South,Mixer Grinder,Home Appliances,"?31,262","?2,832",7,0.090589214,High,Jun
+ORD-1055,6/25/2026,South,Desk,Furniture,"?74,545","?9,732",5,0.130552016,High,Jun
+ORD-1007,6/26/2026,East,Smartphone,Electronics,"?73,796","?7,617",2,0.103216977,High,Jun
+ORD-1051,6/28/2026,North,Smartphone,Electronics,"?117,520","?13,138",4,0.111793737,High,Jun
+ORD-1094,6/30/2026,East,Backpack,Accessories,"?18,571","?1,512",7,0.081417263,High,Jun
+ORD-1026,7/5/2026,East,Coffee Maker,Home Appliances,"?34,812","?2,948",6,0.084683442,High,Jul
+ORD-1011,7/6/2026,South,Running Shoes,Clothing,"?24,570","?5,714",5,0.232560033,High,Jul
+ORD-1008,7/13/2026,North,Water Bottle,Accessories,?650,?136,1,0.209230769,Medium,Jul
+ORD-1065,7/15/2026,North,Desk,Furniture,"?53,700","?13,334",3,0.2483054,High,Jul
+ORD-1016,7/22/2026,West,Wrist Watch,Accessories,"?15,846","?3,760",6,0.237283857,High,Jul
+ORD-1064,7/30/2026,South,Laptop,Electronics,"?191,310","?51,228",3,0.267774816,High,Jul
+ORD-1092,8/1/2026,North,Running Shoes,Clothing,"?27,370","?5,754",7,0.210230179,High,Aug
+ORD-1038,8/5/2026,South,Office Chair,Furniture,"?49,144","?9,223",4,0.187672961,High,Aug
+ORD-1060,8/9/2026,South,Backpack,Accessories,"?18,510","?3,935",6,0.21258779,High,Aug
+ORD-1078,8/9/2026,East,Running Shoes,Clothing,"?3,689",?549,1,0.148820819,Medium,Aug
+ORD-1052,8/13/2026,East,Wrist Watch,Accessories,"?15,708","?2,331",4,0.148395722,High,Aug
+ORD-1066,8/24/2026,East,Backpack,Accessories,"?12,888","?1,648",8,0.127870888,High,Aug
+ORD-1085,8/26/2026,East,Laptop,Electronics,"?199,812","?37,875",4,0.18955318,High,Aug
+ORD-1020,8/28/2026,East,Coffee Maker,Home Appliances,"?9,904","?1,699",2,0.17154685,High,Aug
+ORD-1097,8/28/2026,South,Bookshelf,Furniture,"?59,024","?7,060",7,0.119612361,High,Aug
+ORD-1087,9/1/2026,West,Backpack,Accessories,"?10,808","?2,794",8,0.258512213,High,Sep
+ORD-1045,9/2/2026,South,Air Cooler,Home Appliances,"?44,616","?4,106",6,0.092029765,High,Sep
+ORD-1041,9/4/2026,South,Smartphone,Electronics,"?91,596","?16,262",4,0.177540504,High,Sep
+ORD-1086,9/16/2026,West,Water Bottle,Accessories,"?6,456","?1,779",8,0.275557621,High,Sep
+ORD-1023,9/17/2026,North,Laptop,Electronics,"?374,030","?98,322",5,0.262871962,High,Sep
+ORD-1075,9/17/2026,East,Mixer Grinder,Home Appliances,"?16,192","?4,793",2,0.296010375,High,Sep
+ORD-1088,9/24/2026,West,Desk,Furniture,"?61,788","?9,055",4,0.146549492,High,Sep
+ORD-1029,9/28/2026,West,Headphones,Electronics,"?42,424","?5,075",8,0.119625684,High,Sep
+ORD-1025,9/29/2026,North,Water Bottle,Accessories,"?2,196",?678,3,0.308743169,Medium,Sep
+ORD-1028,9/30/2026,South,Air Cooler,Home Appliances,"?61,064","?19,218",8,0.314718983,High,Sep
+ORD-1021,10/2/2026,East,Jacket,Clothing,"?2,438",?594,1,0.24364233,Medium,Oct
+ORD-1069,10/2/2026,East,Mixer Grinder,Home Appliances,"?54,362","?17,150",7,0.315477723,High,Oct
+ORD-1073,10/3/2026,South,Laptop,Electronics,"?294,770","?60,363",7,0.204779998,High,Oct
+ORD-1040,10/4/2026,North,Water Bottle,Accessories,?462,?109,2,0.235930736,Medium,Oct
+ORD-1002,10/7/2026,North,Headphones,Electronics,"?12,686","?3,270",2,0.257764465,High,Oct
+ORD-1095,10/7/2026,South,Water Bottle,Accessories,"?4,263",?892,7,0.209242318,Medium,Oct
+ORD-1058,10/10/2026,West,Mixer Grinder,Home Appliances,"?17,615","?4,543",5,0.257905194,High,Oct
+ORD-1043,10/12/2026,West,Desk,Furniture,"?77,384","-?5,993",8,-0.07744495,High,Oct
+ORD-1062,10/14/2026,West,Office Chair,Furniture,"?20,736","?3,419",4,0.16488233,High,Oct
+ORD-1050,10/16/2026,North,Bookshelf,Furniture,"?5,152",?979,2,0.190023292,High,Oct
+ORD-1034,10/20/2026,West,Desk,Furniture,"?68,080","?14,257",8,0.209415394,High,Oct
+ORD-1093,10/27/2026,North,Office Chair,Furniture,"?69,167","?20,554",7,0.297164833,High,Oct
+ORD-1082,11/19/2026,South,Coffee Maker,Home Appliances,"?11,060","?1,985",2,0.179475588,High,Nov
+ORD-1032,11/20/2026,North,Laptop,Electronics,"?225,728","?18,448",4,0.08172668,High,Nov
+ORD-1012,11/28/2026,North,Bookshelf,Furniture,"?25,296","?6,092",6,0.24082859,High,Nov
+ORD-1004,11/29/2026,West,Jacket,Clothing,"?6,097",?779,1,0.127767755,High,Nov
+ORD-1098,12/6/2026,North,Coffee Maker,Home Appliances,"?5,027","?1,116",1,0.222001194,High,Dec
+ORD-1030,12/10/2026,East,Office Chair,Furniture,"?34,428","?6,051",4,0.175758104,High,Dec
